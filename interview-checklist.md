@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.Module 1: My application has a small setup. it first goes through handler.py and then it passes to gemini_client.py , so file asks gemini to bring back the answer and i have given gemini its own file so changes are done and stays in one place only
 2.
 3.
-4.
-5.
+4.Module 1: so one failure does not end it here.The code tries up to three attempts,with pauses that gets bigger by each try.The first pause is one second, then two seconds. If Gemini still does not answer,the user is politely asked to try soon and the app continues to run.
+5.Module 1: Here gemini only receives the question that was typed and a short set of instructions on how to reply. The employee name and ID  and all are not sent. The employee details I use are made up. My key lives in `.env` and git does not track that file.One risk with data is this that any private detail typed into the question would still go to Gemini.
 6.
-7.
-8.
+7.Module 1: For the question What is FinnacleDesk? the total was 83 tokens, 44 went in and 39 came out. The reply showed up in about 1.4 seconds.Tokens are parts of text and they are what the cost depends on.
+8.Module 1: My part was the connection to Gemini sending the question,retrying if it failed and keeping track of tokens and time. I was given the chat page, the server and the tests.I started by writing down what needed to be done.Then I made a plan.After that I wrote the code. Tested it. The result was six tests passed and one skipped. The one that was skipped needs the Gemini.
